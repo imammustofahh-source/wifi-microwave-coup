@@ -17,6 +17,9 @@ assert len(ENTRY) <= 200, len(ENTRY)
 assert "\n" not in ENTRY  # one line only
 assert "99% upload" in ENTRY and "microwave" in ENTRY
 assert ENTRY.endswith("staged a tiny coup.")
+# Revision after running it: router voice, 99% timing and the coup
+# twist all survive; no extra clause needed.
+assert "14 devices" in ENTRY and "blinking red light" in ENTRY
 
 out = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
 out.mkdir(parents=True, exist_ok=True)
